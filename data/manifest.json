@@ -1,0 +1,7 @@
+{
+  "id": "obs-mirrativ",
+  "name": "obs-mirrativ",
+  "display_name": "Mirrativ LLStream",
+  "version": "0.1.0",
+  "description": "Mirrativ LLStream v1 service, output and streaming dock for OBS Studio."
+}
